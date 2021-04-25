@@ -39,4 +39,13 @@ This is how the sqlite table looks:
 
 _DBuilder_ manages the connection with the database. It can be used in the same way as you would normally do qith sqlite:
 
+```
+with db.conn:
+    db.c.execute("SELECT Name FROM test")
+    result = db.c.fetchall()
 
+print(result)
+```
+This will give all the cells of the column name.
+
+`[('Yoda',), ('Anakin',), ('Luke',)]`
