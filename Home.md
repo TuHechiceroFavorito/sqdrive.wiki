@@ -13,7 +13,7 @@ urls = {'test':test}
 db = sqd.DBuilder(urls=urls, creds='creds/cred.json', dbname='testing.db')
 ```
 
-_urls_ is a dictionary with all the drive spreadsheet urls. This will be used by the builder to generate a table. It will generate one table per url. They of the dictionary will be the name of the table.
+_urls_ is a dictionary with all the drive spreadsheet urls. This will be used by the builder to generate a table. It will generate one table per url. The keys of the dictionary will be the name of the tables.
 
 _creds_ is the json file in which your Google Drive credentials are stored.
 
