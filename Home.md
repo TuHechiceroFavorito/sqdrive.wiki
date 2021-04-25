@@ -20,4 +20,19 @@ _creds_ is the json file in which your Google Drive credentials are stored.
 Finally, _dbname_ is the name of the database. By default it sets an in memory database
 
 ### You're done!!
-With those 3 lines you have created a local database with all the information that is in the Google drive spreadsheets
+With those 3 lines you have created a local database with all the information that is in the Google drive spreadsheets.
+
+For the example, this is how 'test' spreadsheet looks like in Drive:
+
+![Google Drive table](https://user-images.githubusercontent.com/64440523/115978282-19a68700-a576-11eb-8ff6-932dd9005d8f.png)
+
+This is the structure of _testing.db_
+
+![Database structure](https://user-images.githubusercontent.com/64440523/115978359-9cc7dd00-a576-11eb-86c9-aec202cf22eb.png)
+
+This is how the sqlite table looks:
+
+![SQlite table](https://user-images.githubusercontent.com/64440523/115978335-6c803e80-a576-11eb-9ffb-7f105219edb8.png)
+
+
+## Modify the database
