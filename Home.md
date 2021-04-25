@@ -22,7 +22,7 @@ Finally, _dbname_ is the name of the database. By default it sets an in memory d
 ### You're done!!
 With those 3 lines you have created a local database with all the information that is in the Google drive spreadsheets.
 
-For the example, this is how 'test' spreadsheet looks like in Drive:
+For the example, this is how _test_ spreadsheet looks like in Drive:
 
 ![Google Drive table](https://user-images.githubusercontent.com/64440523/115978282-19a68700-a576-11eb-8ff6-932dd9005d8f.png)
 
