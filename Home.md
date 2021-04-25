@@ -35,4 +35,8 @@ This is how the sqlite table looks:
 ![SQlite table](https://user-images.githubusercontent.com/64440523/115978335-6c803e80-a576-11eb-9ffb-7f105219edb8.png)
 
 
-## Modify the database
+## Get information from the local database
+
+_DBuilder_ manages the connection with the database. It can be used in the same way as you would normally do qith sqlite:
+
+
