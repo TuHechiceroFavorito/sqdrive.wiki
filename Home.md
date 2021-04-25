@@ -35,9 +35,9 @@ This is how the sqlite table looks:
 ![SQlite table](https://user-images.githubusercontent.com/64440523/115978335-6c803e80-a576-11eb-9ffb-7f105219edb8.png)
 
 
-## Get information from the local database
+## Performing any actions on the local database
 
-_DBuilder_ manages the connection with the database. It can be used in the same way as you would normally do qith sqlite:
+_DBuilder_ manages the connection with the database. It can be used in the same way as you would normally do with sqlite:
 
 ```
 with db.conn:
@@ -46,6 +46,24 @@ with db.conn:
 
 print(result)
 ```
-This will give all the cells of the column name.
+
+In this example, the column _Name_ is extracted from the table. It will produce this output.
 
 `[('Yoda',), ('Anakin',), ('Luke',)]`
+
+You can use the same structure to execute any command on the local database.
+
+## Updating the local database
+Use `update_table(url)` to update any changes done in the spreadsheet:
+
+```
+db.update_table(table)
+
+with db.conn:
+    db.c.execute("SELECT Name FROM test")
+    result = db.c.fetchall()
+
+print(result)
+```
+
+`[('Yoda',), ('Darth Vader',), ('Luke',)]`
