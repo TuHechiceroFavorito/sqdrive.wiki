@@ -67,3 +67,5 @@ print(result)
 ```
 
 `[('Yoda',), ('Darth Vader',), ('Luke',)]`
+
+`update_table()` can also accept a list of urls.
