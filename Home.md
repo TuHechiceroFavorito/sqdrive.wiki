@@ -5,8 +5,6 @@ _sqdrive_ allows to create and manage local databases based on Google Drive spre
 _Note: This is a project currently in development. The wiki is not complete. Please, report any issue to help improve the code_
 
 ## Get started
-_Side note: The project is currently in development. To use it, clone the github repository._
-
 The database is created and managed by the _DBuilder_ class:
 
 ```
