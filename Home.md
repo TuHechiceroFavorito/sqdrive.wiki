@@ -2,6 +2,8 @@
 
 _sqdrive_ allows to create and manage local databases based on Google Drive spreadsheets. Having a local copy of all the data allows you to update and read that data locally as much as you want, without having to worry about request limits or internet connection delays.
 
+_Note: This is a project currently in development. The wiki is not complete. Please, report any issue to help improve the code_
+
 ## Get started
 _Side note: The project is currently in development. To use it, clone the github repository._
 
